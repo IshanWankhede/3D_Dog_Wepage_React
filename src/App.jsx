@@ -4,6 +4,7 @@ import { Canvas } from "@react-three/fiber";
 import FloatingLines from "./components/FloatingLines";
 import ColorBends from "./components/ColorBends";
 import Particles from "./components/Particles";
+import BlobCursor from "./components/BlobCursor";
 
 function App() {
   return (
@@ -54,6 +55,24 @@ function App() {
             pixelRatio={1}
           />
         </div>
+        <BlobCursor
+            blobType="circle"
+            fillColor="blue"
+            trailCount={3}
+            sizes={[30, 30, 65]}
+            innerSizes={[20, 35, 25]}
+            innerColor="rgba(255,255,255,0.8)"
+            opacities={[0.6, 0.6, 0.6]}
+            shadowColor="rgba(0,0,0,0.75)"
+            shadowBlur={5}
+            shadowOffsetX={10}
+            shadowOffsetY={10}
+            filterStdDeviation={30}
+            useFilter={true}
+            fastDuration={0.1}
+            slowDuration={0.5}
+            zIndex={100}
+          />
         <div className="images">
           <img id="tomorrowland" src="/tommorowland.png" alt="" />
           <img id="navy-pier" src="/navy-pier.png" alt="" />
