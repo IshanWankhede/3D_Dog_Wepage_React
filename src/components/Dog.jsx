@@ -19,6 +19,8 @@ export const Dog = () => {
 
   const model = useGLTF("/models/dog.drc.glb");
 
+  console.log("Hellow")
+
   useThree(({ camera, scene, gl }) => {
     ((camera.position.z = 0.55),
       (gl.toneMapping = THREE.ReinhardToneMapping),

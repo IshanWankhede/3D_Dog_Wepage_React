@@ -71,7 +71,7 @@ function App() {
             useFilter={true}
             fastDuration={0.1}
             slowDuration={0.5}
-            zIndex={100}
+            zIndex={90}
           />
         <div className="images">
           <img id="tomorrowland" src="/tommorowland.png" alt="" />
